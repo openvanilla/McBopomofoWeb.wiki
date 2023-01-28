@@ -23,3 +23,10 @@
 
 在載入了這個 Extension 之後，就可以打開 Chrome OS 的系統設定，新增輸入法，在當中就可以看到小麥注音。
 
+## 開發
+
+與 Chrome OS 的輸入法開發的相關文件與資源並不多，主要在於幾份文件
+
+- [Chrome Manifest V3](https://developer.chrome.com/docs/extensions/mv3/intro/)
+- [chrome.input.ime API reference](https://developer.chrome.com/docs/extensions/reference/input_ime/)
+
