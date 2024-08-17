@@ -12,4 +12,5 @@
 ## 過去的技術分享
 
 - [如果在 2022 年你想用 Google Extension 開發輸入法](https://docs.google.com/presentation/d/1iXhRjecwkdnTq83SG0ayFetiRkH0mreWo4Zoho1AjZc/edit?usp=sharing) - 2022 年於 COSCUP 分享
+  - [錄影](https://www.youtube.com/watch?v=tJLRhgsJWY8)
 - [小麥注音的點字輸入與轉換](https://docs.google.com/presentation/d/1MCEYoj0ajubsPIMu_7nwkz1l92jF7kbS9oFnjVSRM90/edit?usp=sharing) - 2024 年於 COSCUP 分享
