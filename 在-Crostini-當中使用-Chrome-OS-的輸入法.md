@@ -1,4 +1,4 @@
-在 Chrome OS 上有一套虛擬的 Linux 環境，叫做 [Crostini](https://chromeos.dev/en/linux)，可以讓用戶在 Chromebook 或是安裝了 Chrome OS Flex 的 PC 上也可以安裝、運行各種 Linux 的應用程式，像是 LibreOffice、GIMP 等等，也可以跑 Android Studio、 Visual Studio Code 等開發工具進行軟體開發工作。[〈啟用 Chrome OS 上的 Linux 開發環境〉](https://hoingchromeos.blog/2022/06/19/activate-linux-container-on-chromeos/) 是一篇很好的介紹文章，從那邊可以看到進一步的介紹。
+在 Chrome OS 上有一套虛擬的 Linux 環境，叫做 [Crostini](https://chromeos.dev/en/linux)，可以讓用戶在 Chromebook 或是安裝了 Chrome OS Flex 的 PC 上也可以安裝、運行各種 Linux 的應用程式，像是 LibreOffice、GIMP 等等，也可以跑 Android Studio、 Visual Studio Code 等開發工具進行軟體開發工作。可以參見官方的說明：[啟用 Chrome OS 上的 Linux](https://support.google.com/chromebook/answer/9145439?hl=zh-Hant)。
 
 中文用戶大概都離不開輸入中文的需求，在網路上，很容易可以查到，只要裝了像是 fcitx 這類的 Linux 輸入法，就可以在 Crostini 中輸入中文。
 
