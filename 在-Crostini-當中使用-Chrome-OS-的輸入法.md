@@ -24,3 +24,12 @@ setup_conf ~/.config/systemd/user/sommelier-x@.service.d
 systemctl --user daemon-reload
 systemctl --user restart sommelier{,-x}@{0,1}.service
 ```
+
+## Emacs
+
+要在 Crostini 下的 Emacs，使用 Chrome OS 本身的輸入法，請在 Emacs 的設定檔中加上這幾行
+
+``` lisp
+(setq x-gtk-use-native-input t)
+(global-unset-key (kbd "C-SPC"))
+```
