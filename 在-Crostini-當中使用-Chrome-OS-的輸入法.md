@@ -2,6 +2,8 @@
 
 中文用戶大概都離不開輸入中文的需求，在網路上，很容易可以查到，只要裝了像是 fcitx 這類的 Linux 輸入法，就可以在 Crostini 中輸入中文。
 
+## cros_im
+
 不過，Chrome OS 官方過去一陣子也開發了 [cros_im](https://chromium.googlesource.com/chromiumos/platform2/+/HEAD/vm_tools/cros_im/README.md)，用途是在 Crostini 應用程式中，也可以直接使用 Chrome OS 本身的系統輸入法。之前沒有特定留意相關消息，在 Chrome OS 120 版本後，應該都可以使用，而且使用體驗也比 Linux 的輸入法來得好—像 Fcitx 等輸入法，可能會有 Crostini 下 UI 無法正確出現的問題。
 
 根據 cros_im 本身的說明，在建立好了 Crostini 環境後，首先透過 chrome://flags 連結，打開 Chrome OS 的進階設定，把像是 #crostini-ime-support 、#crostini-qt-ime-support 這些選項都打開，或是指定一些環境變數，包括
@@ -33,3 +35,5 @@ systemctl --user restart sommelier{,-x}@{0,1}.service
 (setq x-gtk-use-native-input t)
 (global-unset-key (kbd "C-SPC"))
 ```
+
+<img width="783" height="358" alt="image" src="https://github.com/user-attachments/assets/8a51f31f-2a3e-4dc7-9228-7f26a575b475" />
