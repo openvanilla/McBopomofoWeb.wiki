@@ -55,32 +55,4 @@ sequenceDiagram
     Module-->>+PIME: 回應
     PIME->>+Module: close: 初始化輸入法
     Module-->>+PIME: 回應
-sequenceDiagram
-    PIME->>+Module: init: 初始化輸入法
-    Module-->>+PIME: 回應
-    PIME->>+Module: onActivate 切到當前輸入法
-    Module-->>+PIME: 回應
-    PIME->>+PIME: 用戶按下按鍵
-    PIME->>+Module: filterKeyDown PIME 詢問輸入法是否該處理這個按鍵
-    Module-->>+PIME: 回應
-    PIME->>+Module: filterKeyDown PIME 要求輸入法處理這個按鍵
-    Module-->>+PIME: 回應
-
-    PIME->>+PIME: 用戶按下按鍵
-    PIME->>+Module: filterKeyDown PIME 詢問輸入法是否該處理這個按鍵
-    Module-->>+PIME: 回應
-    PIME->>+Module: onKeyDown PIME 要求輸入法處理這個按鍵
-    Module-->>+PIME: 回應
-
-    PIME->>+PIME: 用戶放開按鍵
-    PIME->>+Module: filterKeyUp PIME 詢問輸入法是否該處理這個按鍵
-    Module-->>+PIME: 回應
-    PIME->>+Module: onKeyUp PIME 要求輸入法處理這個按鍵
-    Module-->>+PIME: 回應
-
-    PIME->>+Module: onDeactivate 切到其他輸入法
-    Module-->>+PIME: 回應
-    PIME->>+Module: close: 初始化輸入法
-    Module-->>+PIME: 回應
-
 ```
