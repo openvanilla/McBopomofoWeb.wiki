@@ -7,6 +7,15 @@
 - PIME：您可以在 PIME 的[下載區](https://github.com/EasyIME/PIME/releases)中，下載最新穩定版本的 PIME。在安裝時，由於 node.js 是可以選的，所以請記得勾選。
 - 開發環境：您可以使用各種偏好的編輯器，編輯 JavaScript/TypeScript 等程式碼。可以使用 Visual Studio Code、Atom、Sublime Text 等…。
 
+## 編譯
+
+- 一樣是先 `npm install`，安裝相關的相依套件
+- 然後執行 `npm run build:pime`，會在 output/pime 目錄下，產生 PIME 所需要的輸入法模組檔案
+- 將 output/pime 目錄下的檔案，複製到 PIME 的輸入法模組目錄下（通常是 `C:\Program Files (x86)\PIME\node\input_methods\`），這個步驟可以用 `build_pime.bat` 簡化
+- 如果是第一次使用，執行一次 `run_register_ime.bat`，將輸入法模組註冊到 Windows 系統當中
+- 然後重新啟動 PIME server
+- 第一次執行小麥輸入法，會稍微卡頓一下，主要是啟動 Node.js 的執行環境需要一些時間
+
 ## PIME 與其他輸入法框架的差異
 
 絕大多數的輸入法框架與輸入法模組的關係，是屬於 plugin 架構：輸入法框架與輸入法是用同一種程式語言寫成的，在執行輸入法框架的時候，會載入輸入法模組，在收到鍵盤事件的時候，將鍵盤事件轉發到輸入法模組上，然後，輸入法引擎會提供一些基本 UI 的 API，包括輸入緩衝區、選字窗等，而輸入法模組可以透過這些 API 操作 UI。
