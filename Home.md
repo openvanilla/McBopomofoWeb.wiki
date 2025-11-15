@@ -14,6 +14,10 @@
 - [[在 Crostini 當中使用 Chrome OS 的輸入法]]
 - [[Chrome OS 輸入法開發]]
 
+## PIME 相關
+
+- [[PIME 框架下的 Node.js 輸入法開發]]
+
 ## 過去的技術分享
 
 - [如果在 2022 年你想用 Google Extension 開發輸入法](https://docs.google.com/presentation/d/1iXhRjecwkdnTq83SG0ayFetiRkH0mreWo4Zoho1AjZc/edit?usp=sharing) - 2022 年於 COSCUP 分享
