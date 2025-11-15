@@ -31,6 +31,8 @@ systemctl --user restart sommelier{,-x}@{0,1}.service
 
 cros_im 主要可以用在 GTK 開發的程式，像是 Gnome 自己的文書編輯、小記事本等軟體。另外，像是 VIM 與 LibreOffice，因為也有 GTK 的前端，也可以使用。 
 
+cros_im 也可以用在 Visual Studio 上，但 Linux 版本的 Visual Studio 在 Crostini 中的表現實在差強人意，建議可以改用 PWA 版本的 Visual Studio Code，搭原本就在 Chrome OS 中的輸入法。
+
 ## Emacs
 
 要在 Crostini 下的 Emacs，使用 Chrome OS 本身的輸入法，請在 Emacs 的設定檔中加上這幾行
