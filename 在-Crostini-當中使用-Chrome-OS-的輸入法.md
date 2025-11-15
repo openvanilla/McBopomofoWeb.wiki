@@ -27,6 +27,10 @@ systemctl --user daemon-reload
 systemctl --user restart sommelier{,-x}@{0,1}.service
 ```
 
+## 支援的應用程式
+
+cros_im 主要可以用在 GTK 開發的程式，像是 Gnome 自己的文書編輯、小記事本等軟體。另外，像是 VIM 與 LibreOffice，因為也有 GTK 的前端，也可以使用。 
+
 ## Emacs
 
 要在 Crostini 下的 Emacs，使用 Chrome OS 本身的輸入法，請在 Emacs 的設定檔中加上這幾行
