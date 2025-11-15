@@ -12,6 +12,7 @@
 ## Chrome OS 相關
 
 - [[在 Crostini 當中使用 Chrome OS 的輸入法]]
+- [[Chrome OS 輸入法開發]]
 
 ## 過去的技術分享
 
