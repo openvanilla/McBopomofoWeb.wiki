@@ -11,7 +11,7 @@
 
 ## Chrome OS 相關
 
-- [在 Crostini 當中使用 Chrome OS 的輸入法]
+- [在 Crostini 當中使用 Chrome OS 的輸入法](在 Crostini 當中使用 Chrome OS 的輸入法)
 
 ## 過去的技術分享
 
