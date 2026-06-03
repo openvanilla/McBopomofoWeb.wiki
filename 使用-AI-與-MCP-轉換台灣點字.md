@@ -1,4 +1,4 @@
-<img width="1970" height="1428" alt="image" src="https://github.com/user-attachments/assets/b15ae007-494d-4f93-b417-b9ddf8b16dd4" />
+<img alt="image" src="https://github.com/user-attachments/assets/b15ae007-494d-4f93-b417-b9ddf8b16dd4" />
 
 這篇文件快速介紹如何在 Claude 中加上注音轉換成台灣點字的能力，透過 AI 輕鬆地將各種文件轉換出台灣點字，製作點字文件。
 
