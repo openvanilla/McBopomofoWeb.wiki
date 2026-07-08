@@ -25,3 +25,7 @@
 - [小麥注音的點字輸入與轉換](https://docs.google.com/presentation/d/1MCEYoj0ajubsPIMu_7nwkz1l92jF7kbS9oFnjVSRM90/edit?usp=sharing) - 2024 年於 COSCUP 分享
   - [錄影](https://www.youtube.com/watch?v=CFw8mtumP98)
 
+## 注音 Layout
+
+- [[蘇氏鍵盤]] 
+
