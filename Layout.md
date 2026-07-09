@@ -12,5 +12,6 @@
 
 倚天中文系統中的注音排列
 
-<img width="360" height="392" alt="image" src="https://github.com/user-attachments/assets/a37da221-27df-4fdd-83b0-9a4b8df8867d" />
+<img width="253" height="363" alt="image" src="https://github.com/user-attachments/assets/810d6808-04d4-4ffc-aaa1-ccc0e46f3bad" />
+
 
